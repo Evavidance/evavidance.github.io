@@ -115,6 +115,11 @@ ul.points li::marker { color: var(--violet); }
 .video-vedette .telephone { box-shadow: 0 0 46px rgba(34, 211, 238, 0.55); }
 .video-vedette .legende { font-weight: 600; color: var(--texte); }
 .bouton.video { border-color: var(--cyan); box-shadow: 0 0 14px rgba(34, 211, 238, 0.5); margin-top: 1rem; }
+/* Défilé des personnalisations (10/12/2026) : glisser au doigt, sans script. */
+.centre { text-align: center; }
+.defile { display: flex; gap: 1.2rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: 1.2rem 0.6rem 1rem; margin-top: 0.6rem; }
+.defile figure { flex: 0 0 min(230px, 62vw); margin: 0; scroll-snap-align: center; }
+.defile::-webkit-scrollbar { height: 6px; } .defile::-webkit-scrollbar-thumb { background: var(--bord); border-radius: 3px; }
 .legende { text-align: center; color: var(--doux); font-size: 0.9rem; margin-top: 0.5rem; }
 @media (max-width: 640px) { .scene.trois { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 420px) { .scene { gap: 0.6rem; } .telephone { border-radius: 22px; padding: 5px; } .telephone img, .telephone video { border-radius: 18px; } }
