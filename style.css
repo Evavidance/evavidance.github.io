@@ -149,3 +149,12 @@ footer {
   color: var(--doux); font-size: 0.9rem;
 }
 footer a { color: var(--doux); }
+
+/* Page « Deviens testeur » (11/12/2026) */
+.etapes { display: grid; gap: 1.2rem; max-width: 760px; margin: 1.5rem auto 0; }
+.etape-num {
+  display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; margin-right: 0.6rem;
+  border-radius: 50%; background: linear-gradient(135deg, #7c3aed, #22d3ee); color: #fff; font-weight: 700; vertical-align: middle;
+}
+.boutons { display: flex; flex-wrap: wrap; gap: 0 0.8rem; }
+main > .note { max-width: 760px; margin: 0 auto; }
