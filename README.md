@@ -9,6 +9,8 @@ EvaViDance (Eva Vi Dance) fait deux applis Android, en bêta gratuite sur Google
 
 **Nouveau le 12 décembre 2026 : la Boule d'applis** (Vitrines 295) : toutes tes applis sur une boule que tu fais rouler au pouce. → https://evavidance.github.io/#boule
 
+▶ La vidéo de la Boule d'applis (12/12/2026) : https://youtube.com/shorts/HjoTlCxzU-Y
+
 ▶ La vidéo d'une minute (11/12/2026) : https://youtube.com/shorts/VwofpteLX6A
 
 **Deviens testeur** (Android) : https://evavidance.github.io/testeurs.html
