@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://evavidance.github.io/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://evavidance.github.io/testeurs.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://evavidance.github.io/eva.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://evavidance.github.io/vitrines.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://evavidance.github.io/boule-de-navigation-android.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://evavidance.github.io/boule-de-navigation-android.html</loc><lastmod>2026-12-14</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://evavidance.github.io/video/boule-de-navigation-android-demo.jpg</video:thumbnail_loc>
+      <video:title>Nouvelle navigation Android : la boule 3D qui met tout ton téléphone sous ton pouce</video:title>
+      <video:description>Boule de navigation Android, une nouvelle façon de naviguer d'une seule main : la boule s'ouvre d'un toucher et roule au pouce (Redmi 14C, Vitrines 330), puis les dossiers deviennent des boules dans la boule (POCO X8 Pro).</video:description>
+      <video:content_loc>https://evavidance.github.io/video/boule-de-navigation-android-demo.mp4</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/gjGe0zVqeD4</video:player_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-14</video:publication_date>
+    </video:video>
+  </url>
   <url><loc>https://evavidance.github.io/android-navigation-ball.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://evavidance.github.io/nouveautes.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://evavidance.github.io/mentions.html</loc><lastmod>2026-12-12</lastmod></url>
