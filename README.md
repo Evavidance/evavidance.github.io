@@ -7,6 +7,10 @@ EvaViDance (Eva Vi Dance) fait deux applis Android, en bêta gratuite sur Google
 - **Eva**, l'assistante vocale qui fonctionne dans ton téléphone : messages lus dans l'oreillette, appels, minuteurs, mode réunion, pilotage des applis, mains libres. → https://evavidance.github.io/eva.html
 - **Vitrines**, le sur-launcher gratuit et sans pub : tes applis rangées dans des globes 3D, et un décor animé qui s'ouvre sur tes applis (roues de la moto, lune, planète). → https://evavidance.github.io/vitrines.html
 
+**La boule de navigation Android** : toutes tes applis dans une boule 3D que tu fais rouler au pouce ; l'appli du centre s'ouvre d'un toucher, les dossiers s'ouvrent comme une boule dans la boule. Sans changer de launcher. En images : https://evavidance.github.io/boule-de-navigation-android.html · In English (Android navigation ball, one-handed app drawer): https://evavidance.github.io/android-navigation-ball.html
+
+▶ Boule de navigation Android : toutes tes applis dans une boule 3D, sous ton pouce (14/12/2026) : https://youtube.com/shorts/62mRMO27RCA
+
 **Nouveau le 12 décembre 2026 : la Boule d'applis** (Vitrines 295) : toutes tes applis sur une boule que tu fais rouler au pouce. → https://evavidance.github.io/#boule
 
 **Et ses dossiers** (Vitrines 308, le même soir) : tes applis rangées dans des dossiers jaunes ; un toucher ouvre, deux touchers remontent. Boule d'applis à dossiers et son système de navigation au pouce dans les dossiers © 2026 Daniel Techer — EvaViDance.
