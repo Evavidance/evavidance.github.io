@@ -15,7 +15,7 @@ EvaViDance (Eva Vi Dance) fait deux applis Android, en bêta gratuite sur Google
 
 **Nouveau le 12 décembre 2026 : la Boule d'applis** (Vitrines 295) : toutes tes applis sur une boule que tu fais rouler au pouce. → https://evavidance.github.io/#boule
 
-**Et ses dossiers** (Vitrines 308, le même soir) : tes applis rangées dans des dossiers jaunes ; un toucher ouvre, deux touchers remontent. Boule d'applis à dossiers et son système de navigation au pouce dans les dossiers © 2026 Daniel Techer — EvaViDance.
+**Et ses dossiers** (Vitrines 308, le même soir) : tes applis rangées dans des dossiers jaunes ; un toucher ouvre, deux touchers remontent. Boule d'applis à dossiers et son système de navigation au pouce dans les dossiers © 2026 Daniel Técher — EvaViDance.
 
 ▶ Vitrines, une seule page suffit, tout sous ton pouce (13/12/2026) : https://youtube.com/shorts/sscpgN4TTS8
 
@@ -27,7 +27,7 @@ EvaViDance (Eva Vi Dance) fait deux applis Android, en bêta gratuite sur Google
 
 **Deviens testeur** (Android) : https://evavidance.github.io/testeurs.html
 
-Idées et conception : Daniel Techer. Développeur : Daniel Techer, avec Claude Code (Anthropic).
+Idées et conception : Daniel Técher. Développeur : Daniel Técher, avec Claude Code (Anthropic).
 
 Contact : evavidance@outlook.com
 
