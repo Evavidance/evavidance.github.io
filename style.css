@@ -176,3 +176,20 @@ h1.titre-long { font-size: clamp(1.7rem, 4.6vw, 2.7rem); max-width: 860px; margi
 .pastille-nouveau { display: inline-block; margin: 0 0 0.6rem; padding: 0.25rem 0.9rem; border-radius: 999px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.85rem; color: #1a1205; background: #FDE047; box-shadow: 0 0 22px rgba(253, 224, 71, 0.55); }
 h2.titre-long { font-size: clamp(1.5rem, 4vw, 2.3rem); max-width: 860px; margin: 0.2rem auto; line-height: 1.2; }
 .bandeau.boule { padding-bottom: 1rem; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+
+/* 20/12/2026 : les pubs en tête et des boutons qui donnent envie de cliquer */
+.pub-choc { padding-top: 2rem; }
+.pub-tete { position: relative; max-width: 980px; margin: 1.4rem auto 0; padding: 3px; border-radius: 20px; background: linear-gradient(120deg, #84ff3c, #22d3ee, #a855f7, #ec4899, #84ff3c); background-size: 300% 300%; animation: pub-bord 8s linear infinite; box-shadow: 0 0 60px rgba(168, 85, 247, 0.55), 0 0 120px rgba(34, 211, 238, 0.25); }
+.pub-tete video { width: 100%; display: block; border-radius: 17px; background: #000; }
+.pub-tete.haute { max-width: 360px; }
+.son-pub { position: absolute; left: 0; right: 0; bottom: 16px; margin: 0 auto; width: max-content; border: 0; cursor: pointer; font-family: inherit; font-weight: 800; font-size: 1.05rem; padding: 0.8rem 1.4rem; border-radius: 999px; color: #1a1205; background: #FDE047; box-shadow: 0 0 24px rgba(253, 224, 71, 0.8); animation: pub-pulse 1.8s ease-in-out infinite; }
+.ctas { display: flex; flex-wrap: wrap; gap: 0.9rem; justify-content: center; margin: 1.4rem 0 0; }
+.cta-geant { display: inline-block; font-weight: 800; font-size: 1.2rem; padding: 1rem 1.8rem; border-radius: 999px; color: #0b0618; background: linear-gradient(90deg, #84ff3c, #22d3ee); box-shadow: 0 0 28px rgba(132, 255, 60, 0.6); text-decoration: none; animation: pub-pulse 2.4s ease-in-out infinite; }
+.cta-geant:hover { color: #0b0618; filter: brightness(1.12); }
+.cta-geant.store { color: #fff; background: linear-gradient(90deg, #a855f7, #ec4899); box-shadow: 0 0 28px rgba(168, 85, 247, 0.65); animation-delay: 1.2s; }
+.cta-geant.store:hover { color: #fff; }
+.puces-choc { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin: 1.1rem 0 0; padding: 0; list-style: none; }
+.puces-choc li { padding: 0.35rem 0.9rem; border-radius: 999px; border: 1px solid var(--bord); background: rgba(168, 85, 247, 0.12); font-weight: 700; }
+@keyframes pub-bord { to { background-position: 300% 0; } }
+@keyframes pub-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+@media (prefers-reduced-motion: reduce) { .pub-tete, .cta-geant, .son-pub { animation: none; } }
