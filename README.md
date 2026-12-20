@@ -17,9 +17,9 @@ EvaViDance (Eva Vi Dance) fait deux applis Android, en bêta gratuite sur Google
 
 **Et ses dossiers** (Vitrines 308, le même soir) : tes applis rangées dans des dossiers jaunes ; un toucher ouvre, deux touchers remontent. Boule d'applis à dossiers et son système de navigation au pouce dans les dossiers © 2026 Daniel Técher — EvaViDance.
 
-▶ Vitrines, une seule page suffit, tout sous ton pouce (13/12/2026) : https://youtube.com/shorts/sscpgN4TTS8
+▶ Vitrines, une seule page suffit, tout sous ton pouce (13/12/2026) : https://youtube.com/shorts/vZYviliQsD8
 
-▶ La vidéo de la boule à dossiers (12/12/2026) : https://youtube.com/shorts/0Lw4p82SKfs
+▶ La vidéo de la boule à dossiers (12/12/2026) : https://youtube.com/shorts/Wi1oFfCB5IA
 
 ▶ La vidéo de la Boule d'applis (12/12/2026) : https://youtube.com/shorts/HjoTlCxzU-Y
 
