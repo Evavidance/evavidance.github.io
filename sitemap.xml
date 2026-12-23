@@ -1,8 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://evavidance.github.io/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://evavidance.github.io/globe-de-navigation-windows.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://evavidance.github.io/windows-navigation-globe.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://evavidance.github.io/globe-de-navigation-windows.html</loc><lastmod>2026-12-23</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://evavidance.github.io/video/globe-30s-16-9.jpg</video:thumbnail_loc>
+      <video:title>Ton bureau est en désordre ? Range tout ton PC dans un globe</video:title>
+      <video:description>Une petite boule dans un coin de l'écran s'ouvre en globe : applis, dossiers et sites préférés, sur Windows 10 et 11.</video:description>
+      <video:content_loc>https://evavidance.github.io/video/globe-30s-16-9.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-12-23</video:publication_date>
+    </video:video>
+  </url>
+  <url><loc>https://evavidance.github.io/windows-navigation-globe.html</loc><lastmod>2026-12-23</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://evavidance.github.io/video/globe-30s-en-16-9.jpg</video:thumbnail_loc>
+      <video:title>Is your desktop a mess? Put your whole PC in one globe</video:title>
+      <video:description>A little ball in a corner of the screen opens into a globe: apps, folders and favorite websites, on Windows 10 and 11.</video:description>
+      <video:content_loc>https://evavidance.github.io/video/globe-30s-en-16-9.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-12-23</video:publication_date>
+    </video:video>
+  </url>
+  <url><loc>https://evavidance.github.io/ranger-bureau-windows.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://evavidance.github.io/tidy-windows-desktop.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://evavidance.github.io/testeurs.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://evavidance.github.io/eva.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://evavidance.github.io/vitrines.html</loc><lastmod>2026-12-23</lastmod></url>
