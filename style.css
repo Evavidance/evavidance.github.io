@@ -193,3 +193,19 @@ h2.titre-long { font-size: clamp(1.5rem, 4vw, 2.3rem); max-width: 860px; margin:
 @keyframes pub-bord { to { background-position: 300% 0; } }
 @keyframes pub-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
 @media (prefers-reduced-motion: reduce) { .pub-tete, .cta-geant, .son-pub { animation: none; } }
+
+/* 23/12/2026 : prix, versions précédentes, trois blocs de l'accueil */
+.neon-texte { color: var(--cyan); }
+.prix { margin: 1rem 0 0; font-size: 1.15rem; color: var(--texte); }
+.version-avant { margin: 2rem 0 0.8rem; color: var(--doux); font-size: 1.1rem; }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-top: 1.2rem; }
+.trio .carte { display: flex; flex-direction: column; text-align: center; padding: 1.1rem; }
+.trio .visuel { height: 300px; display: flex; align-items: center; justify-content: center; margin-bottom: 0.8rem; }
+.trio .visuel img { max-height: 300px; width: auto; max-width: 100%; border-radius: 16px; }
+.trio h2 { margin: 0.2rem 0 0; font-size: 1.6rem; }
+.trio .promesse { color: var(--texte); font-weight: 700; font-size: 1.1rem; }
+.trio .bouton { margin-top: auto; align-self: center; }
+.trio p + .bouton { margin-top: auto; }
+.trio .carte > p:last-of-type { margin-bottom: 1rem; }
+@media (max-width: 860px) { .trio { grid-template-columns: 1fr; } .trio .visuel { height: 230px; } .trio .visuel img { max-height: 230px; } }
+.grille.paire { grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); }

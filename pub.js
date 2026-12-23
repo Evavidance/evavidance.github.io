@@ -12,3 +12,10 @@
     });
   });
 })();
+// 23/12/2026 : les boucles muettes ne se chargent et ne tournent que quand on les voit.
+(function () {
+  var v = document.querySelectorAll('video[data-visible]');
+  if (!v.length || !('IntersectionObserver' in window)) { v.forEach(function (x) { x.controls = true; }); return; }
+  var o = new IntersectionObserver(function (l) { l.forEach(function (e) { if (e.isIntersecting) { e.target.play().catch(function () {}); } else { e.target.pause(); } }); }, { threshold: 0.25 });
+  v.forEach(function (x) { o.observe(x); });
+})();

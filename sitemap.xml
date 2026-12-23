@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://evavidance.github.io/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://evavidance.github.io/globe-de-navigation-windows.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://evavidance.github.io/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://evavidance.github.io/globe-de-navigation-windows.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://evavidance.github.io/windows-navigation-globe.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://evavidance.github.io/testeurs.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://evavidance.github.io/eva.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://evavidance.github.io/vitrines.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://evavidance.github.io/eva.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://evavidance.github.io/vitrines.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://evavidance.github.io/boule-de-navigation-android.html</loc><lastmod>2026-12-14</lastmod>
     <video:video>
       <video:thumbnail_loc>https://evavidance.github.io/video/boule-de-navigation-android-demo.jpg</video:thumbnail_loc>
