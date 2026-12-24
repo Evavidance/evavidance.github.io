@@ -215,3 +215,8 @@ details.plus summary { cursor: pointer; padding: 0.9rem 0; font-weight: 700; col
 details.plus summary:hover { color: var(--cyan); }
 details.plus[open] { padding-bottom: 1.2rem; }
 .duo .video-vedette { margin-top: 0; }
+
+/* 24/12/2026 : avertissement bien visible (secousse : Eva obligatoire). */
+.attention { max-width: 640px; margin: 1.2rem auto; padding: 0.9rem 1.1rem; border: 2px solid #FBBF24; border-radius: 16px; background: rgba(251, 191, 36, 0.12); color: var(--texte); text-align: center; font-size: 1.1rem; font-weight: 700; line-height: 1.4; }
+.attention b { display: block; color: #FBBF24; font-size: 1.25rem; margin-bottom: 0.2rem; }
+.attention small { display: block; margin-top: 0.4rem; color: var(--doux); font-size: 0.92rem; font-weight: 500; }
