@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://evavidance.github.io/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://evavidance.github.io/globe-de-navigation-windows.html</loc><lastmod>2026-12-23</lastmod>
+  <url><loc>https://evavidance.github.io/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://evavidance.github.io/globe-de-navigation-windows.html</loc><lastmod>2026-12-28</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://evavidance.github.io/video/toutes-tes-applis-16-9.jpg</video:thumbnail_loc>
+      <video:title>Toutes tes applications dans une seule sphère ! (PC et téléphone)</video:title>
+      <video:description>Toutes tes applications et toutes tes pages dans une seule sphère, sur Windows 10 et 11 et sur Android.</video:description>
+      <video:content_loc>https://evavidance.github.io/video/toutes-tes-applis-16-9.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+    </video:video>
     <video:video>
       <video:thumbnail_loc>https://evavidance.github.io/video/globe-30s-16-9.jpg</video:thumbnail_loc>
       <video:title>Ton bureau est en désordre ? Range tout ton PC dans un globe</video:title>
