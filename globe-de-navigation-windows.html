@@ -60,6 +60,46 @@
     <p class="sous-titre centre">Un clic sur « Déployer », ou la touche F11 : le globe roule sur l'écran et pose tes applis bien à plat. Encore un clic, et il redevient un globe.</p>
     <figure style="margin:1rem auto 0;max-width:1000px"><video src="video/globe-deployer-16-9.mp4" poster="video/globe-deployer-16-9.jpg" controls playsinline preload="none" style="width:100%;border-radius:18px;box-shadow:0 0 46px rgba(34,211,238,.4)" aria-label="Vidéo de 29 secondes avec musique : le globe de navigation sur un bureau Windows 11, applis par familles, dossiers et sites ; puis le bouton « Déployer » : le globe roule sur l'écran, pose toutes les applis à plat, et redevient un globe"></video><figcaption class="legende">Version 1.0.5, en 29 secondes · <a href="https://youtu.be/b5mV_W2x_qs">aussi sur YouTube</a></figcaption></figure>
 
+    <!-- Jours sans icônes : le compteur et le globe du jour changent tout seuls -->
+    <h2 id="jours-sans-icones" style="scroll-margin-top:7rem">Cache tes icônes, <span class="neon">profite de ton fond !</span></h2>
+    <style>
+    .jsi{position:relative;aspect-ratio:16/9;max-width:1000px;margin:1rem auto 0;overflow:hidden;border-radius:14px;container-type:inline-size;background:#14101f url(video/jours-diamant.jpg) center/cover;color:#fff}
+    .jsi video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;border:0;border-radius:0;margin:0}
+    .jsi .jp{position:absolute;left:5cqw;top:23cqw;width:27cqw;box-sizing:border-box;background:#fff;color:#17122b;border:.5cqw solid #ffc91f;border-radius:1.2cqw;text-align:center;padding:1.2cqw .6cqw 1cqw;box-shadow:0 1.4cqw 3cqw #000a;font-weight:900;line-height:1.15;margin:0;font-size:1.85cqw}
+    .jsi .jn{display:block;width:fit-content;min-width:13.5cqw;box-sizing:border-box;margin:.6cqw auto .8cqw;padding:0 1.4cqw .9cqw;background:#17122b;color:#b6ff4a;border-radius:.8cqw;font-size:9cqw;line-height:1.05;font-variant-numeric:tabular-nums}
+    .jsi .jj{display:block;color:#38800f;font-size:2.12cqw}.jsi .jr{display:block;font-size:1.3cqw;font-weight:600;color:#544e69;margin-top:.4cqw}
+    .jsi .jb{position:absolute;left:0;right:0;bottom:0;height:3cqw;background:#15121fe0;border-top:1px solid #ffffff22;display:flex;align-items:center;justify-content:center;gap:1cqw}
+    .jsi .jw{width:1.6cqw;height:1.6cqw;display:grid;grid-template-columns:1fr 1fr;gap:.12cqw}.jsi .jw i{background:linear-gradient(135deg,#7fd6ff,#1e8df0);border-radius:.1cqw}
+    .jsi .js{width:14cqw;height:1.8cqw;border-radius:1cqw;background:#ffffff1f;font-size:.8cqw;line-height:1.75cqw;padding-left:.9cqw;color:#ffffffc0;box-sizing:border-box}
+    .jsi .jh{position:absolute;right:1cqw;font-size:.72cqw;line-height:1.05cqw;text-align:right}
+    @container (max-width:600px){.jsi .jp{left:3cqw;top:11cqw;width:46cqw;font-size:3.1cqw;border-width:.9cqw}.jsi .jn{font-size:15cqw;min-width:22cqw}.jsi .jj{font-size:3.8cqw}.jsi .jr{font-size:2.9cqw}}
+    </style>
+    <div class="jsi" id="jsi"><video muted loop playsinline preload="none" aria-hidden="true"></video>
+      <p class="jp">CE BUREAU A PASSÉ <span class="jn" id="jsi-n">4</span> <span class="jj" id="jsi-j">JOURS SANS ICÔNES</span> <span class="jr">Record précédent : 0</span></p>
+      <div class="jb" aria-hidden="true"><div class="jw"><i></i><i></i><i></i><i></i></div><div class="js">Rechercher</div><div class="jh" id="jsi-h"></div></div></div>
+    <p class="centre" style="text-align:center">Le compteur avance tous les jours, et le globe change avec lui. Aujourd'hui : <b id="jsi-g">Diamant noir</b>.<br><small>Photo : Alexander Slash, Unsplash</small></p>
+    <script>
+    (function(){
+      // Premier jour sans icônes. Si une icône revient : mettre la nouvelle date ici.
+      var DEPART = Date.UTC(2026,11,25), $ = function(i){return document.getElementById(i)}, avant = -1;
+      var G = [["fume","Verre fumé"],["hexagones","Hexagones"],["kintsugi","Kintsugi"],["terreneon","Terre néon"],["diamant","Diamant noir"],["neon","Néon"],["eclipse","Éclipse"]];
+      var b = $("jsi"), v = b.querySelector("video"), calme = matchMedia("(prefers-reduced-motion:reduce)").matches, vu = false;
+      function joue(){ if (vu && !calme) { var p = v.play(); if (p) p.catch(function(){}); } else v.pause(); }
+      function maj(){
+        var m = new Date(), p = {};
+        new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Paris",year:"numeric",month:"numeric",day:"numeric"}).formatToParts(m).forEach(function(x){p[x.type]=+x.value});
+        var n = Math.max(0, Math.round((Date.UTC(p.year,p.month-1,p.day)-DEPART)/864e5));
+        $("jsi-h").innerHTML = m.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"})+"<br>"+m.toLocaleDateString("fr-FR");
+        if (n === avant) return; avant = n;
+        var g = G[n % G.length];
+        $("jsi-n").textContent = n; $("jsi-j").textContent = (n>1?"JOURS":"JOUR")+" SANS ICÔNES"; $("jsi-g").textContent = g[1];
+        b.style.backgroundImage = "url(video/jours-"+g[0]+".jpg)"; v.poster = "video/jours-"+g[0]+".jpg"; v.src = "video/jours-"+g[0]+".mp4"; joue();
+      }
+      maj(); setInterval(maj, 20000);
+      if ("IntersectionObserver" in window) new IntersectionObserver(function(e){ vu = e[0].isIntersecting; joue(); },{rootMargin:"100px"}).observe(b); else { vu = true; joue(); }
+    })();
+    </script>
+
     <h2>En petit, dans un <span class="neon">coin de l'écran</span></h2>
     <p class="sous-titre centre" style="font-weight:700;color:var(--texte);font-size:1.3rem">Dans un coin. <span class="neon-texte">Le coin que tu veux !</span></p>
     <figure style="margin:1rem auto 0;max-width:1000px"><video src="video/globe-bureau-windows.mp4" poster="video/globe-bureau-windows.jpg" autoplay muted loop playsinline preload="metadata" style="width:100%;border-radius:14px" aria-label="Vidéo muette en boucle : sur un bureau Windows 11 d'origine, le petit globe vert tourne en bas à droite, au-dessus de l'heure ; il s'ouvre en grand avec ses familles d'applis et Firefox au centre, puis se referme dans son coin"></video><figcaption class="legende">Vraie prise sur un PC Windows 11, le 17 décembre 2026 : le globe vit dans son coin, s'ouvre en grand d'un raccourci (Ctrl+Alt+Espace), puis se range. <a href="video/globe-bureau-windows.gif">La même en GIF</a></figcaption></figure>
