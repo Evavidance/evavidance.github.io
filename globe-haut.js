@@ -49,8 +49,7 @@ function situe(dt){const q=place0.getBoundingClientRect(),tete=document.querySel
 gs.style.width=gs.style.height=S+"px";gs.style.transform=`translate(${x-S/2}px,${y-S/2}px)`;voile.style.opacity=g;voile.style.visibility=g?"visible":"hidden";moins.hidden=e<.95;plus.hidden=e<.95||e>1.05;b.style.touchAction=actif()?"none":"manipulation";en2=Math.max(e,chez?2*(1-c):0);return!fini}
 function va(n){n=Math.max(0,Math.min(2,n));if(n===niv)return;if(niv===2&&history.state?.globe)history.back();if(n===2)try{history.pushState({globe:1},"")}catch{}if(n>niv&&!niv&&!but){vit=1.8;axe=norm([.25,1,0])}niv=n;lu=0;calmeN=0;garde()}
 function ouvre(o){if(o===page){niv?va(0):classique();return}
-if(/^http/.test(o.h)){const a=document.createElement("a");a.href=o.h;a.target="_blank";a.rel="noopener";a.click();return}
-const grand=niv===2;niv=1;garde();if(!document.dispatchEvent(new CustomEvent("globe-va",{detail:o.h,cancelable:true}))){arrive(o);return}
+const grand=niv===2;niv=1;garde();if(!/^http/.test(o.h)&&!document.dispatchEvent(new CustomEvent("globe-va",{detail:o.h,cancelable:true}))){arrive(o);return}
 grand&&history.state?.globe?location.replace(o.h):location.href=o.h}
 function arrive(o){page=o;but=o?o.p:null;lu=0;accueil();if(chez){niv=0;e=0;coin=0;libre=false;but=A[0].p}}
 function classique(){acc.nextElementSibling?.scrollIntoView({behavior:calme?"auto":"smooth"})}
