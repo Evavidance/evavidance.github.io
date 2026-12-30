@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://evavidance.github.io/sitemap.xml
+Sitemap: https://evavidance.github.io/plan-du-site.xml
