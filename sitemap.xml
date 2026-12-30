@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://evavidance.github.io/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://evavidance.github.io/globe-de-navigation-windows.html</loc><lastmod>2026-12-29</lastmod>
+  <url><loc>https://evavidance.github.io/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://evavidance.github.io/globe-de-navigation-windows.html</loc><lastmod>2026-12-30</lastmod>
     <video:video>
       <video:thumbnail_loc>https://evavidance.github.io/video/toutes-tes-applis-16-9.jpg?v=2</video:thumbnail_loc>
       <video:title>Toutes tes applications dans une seule sphère ! (PC et téléphone)</video:title>
@@ -19,7 +19,7 @@
       <video:publication_date>2026-12-23</video:publication_date>
     </video:video>
   </url>
-  <url><loc>https://evavidance.github.io/windows-navigation-globe.html</loc><lastmod>2026-12-29</lastmod>
+  <url><loc>https://evavidance.github.io/windows-navigation-globe.html</loc><lastmod>2026-12-30</lastmod>
     <video:video>
       <video:thumbnail_loc>https://evavidance.github.io/video/globe-30s-en-16-9.jpg</video:thumbnail_loc>
       <video:title>Is your desktop a mess? Put your whole PC in one globe</video:title>
@@ -29,8 +29,12 @@
       <video:publication_date>2026-12-23</video:publication_date>
     </video:video>
   </url>
-  <url><loc>https://evavidance.github.io/ranger-bureau-windows.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://evavidance.github.io/tidy-windows-desktop.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://evavidance.github.io/ranger-bureau-windows.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://evavidance.github.io/tidy-windows-desktop.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://evavidance.github.io/cacher-icones-bureau-windows.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://evavidance.github.io/hide-desktop-icons-windows.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://evavidance.github.io/lanceur-applications-windows.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://evavidance.github.io/app-launcher-windows.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://evavidance.github.io/testeurs.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://evavidance.github.io/eva.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://evavidance.github.io/vitrines.html</loc><lastmod>2026-12-23</lastmod></url>
