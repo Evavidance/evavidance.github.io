@@ -80,3 +80,22 @@ main .cta-geant.store{background:#a8ea3c!important;border-color:#a8ea3c!importan
 .pub-tete.haute .son-pub{position:static!important;transform:none!important;display:block;margin:.9rem auto 1rem}
 .pub-tete.haute{height:auto!important}
 .pub-tete.haute{background:none!important;box-shadow:none!important}
+
+/* 30/12/2026, 2e passe : avant/après, trois aperçus de même taille, tous les modèles visibles, plus de carré bleu au toucher */
+a,button,summary,video,label,input,[role=button]{-webkit-tap-highlight-color:transparent}
+:focus{outline:0}:focus-visible{outline:2px solid #a8ea3c;outline-offset:3px;border-radius:6px}
+.sobres button:active i,.trio .visuel:active img{transform:scale(.96)}
+.compare{margin:4.5rem 0 0;text-align:center}.compare h2{font-size:clamp(2.1rem,5.2vw,3.6rem);line-height:1.1;margin:0 0 1.8rem;text-align:center}
+.aa{position:relative;overflow:hidden;border-radius:16px;aspect-ratio:16/9;background:#0a0c10;box-shadow:0 0 0 1px var(--bord),0 34px 100px rgba(0,0,0,.6);cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.aa video,.aa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 50%;display:block;pointer-events:none}
+.aa img{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.aa b{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 18px rgba(0,0,0,.6);pointer-events:none}
+.aa b:after{content:"\2039\2002\203A";position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px;border-radius:50%;background:#fff;color:#0a0c10;font:700 26px/50px "Segoe UI",sans-serif;text-align:center}
+.aa input{position:absolute;inset:auto 0 0;width:100%;height:1px;margin:0;opacity:0;pointer-events:none}.aa:has(input:focus-visible){outline:3px solid #a8ea3c;outline-offset:4px}
+.compare .legende{margin-top:1.1rem}.compare .legende span{opacity:.75}
+.trio .visuel{display:grid!important;place-items:center;aspect-ratio:1/.86;height:auto!important;border-radius:10px;overflow:hidden;background:linear-gradient(rgba(10,12,16,.25),rgba(10,12,16,.6)),url(img/horizon.webp) 50% 30%/170%!important}
+.trio .visuel img,.trio .visuel img[src$=".svg"]{width:74%!important;height:auto!important;max-height:none!important;object-fit:contain;border-radius:50%!important;box-shadow:none!important;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55));transition:transform .25s}
+.trio .visuel img[src$=".svg"]{width:88%!important}.trio .visuel:hover img{transform:scale(1.04)}
+.auteur{margin:4.5rem calc(50% - 50vw) 0;padding:7rem 1.2rem 6rem;border:0;background:linear-gradient(#0a0c10,rgba(10,12,16,.25) 45%,rgba(10,12,16,.35) 70%,#0a0c10),url(img/horizon.webp) 50% 22%/cover;text-shadow:0 2px 16px rgba(0,0,0,.7);font-size:1.3rem}
+html,body{overflow-x:clip}
+@media(max-width:700px){.compare{margin-top:3.4rem}.aa{aspect-ratio:4/5}.sobres .choix{grid-template-columns:repeat(8,1fr);overflow:visible;margin:0;padding:8px 0;gap:1.1rem .5rem}.sobres .choix button{grid-column:span 2;font-size:.8rem}.sobres .choix button:nth-child(5){grid-column:2/span 2}.auteur{padding:5rem 1.2rem 4rem;font-size:1.15rem}}
