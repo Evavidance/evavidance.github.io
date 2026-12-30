@@ -24,6 +24,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Is your desktop a mess? Put your whole PC in one globe", "description": "A little ball in a corner of the screen opens into a globe: apps sorted into groups, folders and favorite websites, on Windows 10 and 11.", "thumbnailUrl": "https://evavidance.github.io/video/globe-30s-en-16-9.jpg", "uploadDate": "2026-12-23T12:00:00+01:00", "duration": "PT32S", "contentUrl": "https://evavidance.github.io/video/globe-30s-en-16-9.mp4", "embedUrl": "https://www.youtube.com/embed/dSTnIi23-z8"}</script>
   <link rel="icon" href="img/eva-embleme.webp">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="horizon.css?v=1">
 </head>
 <body>
   <header class="entete">
@@ -35,7 +36,7 @@
       <a href="globe-de-navigation-windows.html" hreflang="fr" lang="fr">Français</a>
     </nav>
   </header>
-  <script src="globe-haut.js?v=13"></script>
+  <script src="globe-haut.js?v=14"></script>
 
   <main>
     <section class="bandeau">
@@ -44,11 +45,14 @@
       <p class="sous-titre" style="font-weight:700;color:var(--texte);font-size:1.3rem">Your apps, your folders and your websites in a sphere.<br><span class="neon-texte">Spin it with the mouse, click, it opens.</span></p>
       <figure class="pub-tete" style="max-width:1000px"><video src="video/globe-bureau-windows.mp4" poster="video/globe-bureau-windows.jpg" autoplay muted loop playsinline preload="auto" aria-label="Silent looping video: on a Windows 11 desktop, the small green globe spins in the bottom right corner, above the clock; it opens full size with its app groups, then closes back into its corner"></video></figure>
       <p class="legende">Filmed on a real Windows 11 PC, with the app in French. The globe follows the language of your Windows.</p>
-      <div class="ctas"><a class="cta-geant store" href="https://apps.microsoft.com/detail/9NS1SNRHSB27">🪟 Get it on the Microsoft Store</a></div>
+      <div class="ctas"><a class="cta-geant store" href="https://apps.microsoft.com/detail/9NS1SNRHSB27">Get it on the Microsoft Store</a></div>
       <p class="prix"><b>One-time purchase.</b> Free updates.</p>
       <p class="legende">Any problem with the globe? <a href="mentions.html" hreflang="fr">Write to me</a>, I'll answer you personally.</p>
       <p style="font-size:1.15rem;margin:1.4rem 0 0"><b><i>© Daniel Técher — designer and creator of the navigation globe.</i></b><br><span class="legende">Created in France, December 2026 · Store name: “Globe de navigation”</span></p>
     </section>
+
+    <section class="sobres" aria-label="A few globes"><div class="choix"><button type="button" data-g="diamant" aria-pressed="false"><i style="background-image:url(video/jours-diamant.jpg)"></i>Black diamond</button><button type="button" data-g="fume" aria-pressed="false"><i style="background-image:url(video/jours-fume.jpg)"></i>Smoked glass</button><button type="button" data-g="eclipse" aria-pressed="false"><i style="background-image:url(video/jours-eclipse.jpg)"></i>Eclipse</button><button type="button" data-g="hexagones" aria-pressed="false"><i style="background-image:url(video/jours-hexagones.jpg)"></i>Hexagons</button><button type="button" data-g="kintsugi" aria-pressed="false"><i style="background-image:url(video/jours-kintsugi.jpg)"></i>Kintsugi</button><button type="button" data-g="terreneon" aria-pressed="false"><i style="background-image:url(video/jours-terreneon.jpg)"></i>Neon Earth</button><button type="button" data-g="neon" aria-pressed="false"><i style="background-image:url(video/jours-neon.jpg)"></i>Neon</button></div><p class="legende centre">Tap a globe, it spins. More than 60 to choose from.</p></section>
+    <script>(function(){var s=document.querySelector(".sobres"),l=s.querySelectorAll("button"),calme=matchMedia("(prefers-reduced-motion:reduce)").matches;function va(b){l.forEach(function(x){var v=x.querySelector("video");x.setAttribute("aria-pressed",x===b);if(x!==b&&v)v.pause()});var i=b.querySelector("i"),v=i.querySelector("video");if(!v){v=document.createElement("video");v.muted=v.loop=v.playsInline=true;v.setAttribute("playsinline","");v.src="video/jours-"+b.dataset.g+".mp4";i.append(v)}var p=v.play();if(p)p.catch(function(){})}l.forEach(function(b){b.onclick=function(){va(b)};b.onpointerenter=function(e){if(e.pointerType==="mouse")va(b)}});if(!calme&&"IntersectionObserver" in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();va(l[0])}},{threshold:.4});o.observe(s)}})()</script>
 
     <h2 id="unroll" style="scroll-margin-top:7rem">New: it <span class="neon">unrolls!</span></h2>
     <p class="sous-titre centre">Click “Unroll”, or press F11: the globe rolls across the screen and lays your apps out flat. One more click, and it's a globe again.</p>
@@ -92,6 +96,7 @@
       <div class="carte"><h3>The globe stays a globe</h3><p>The “Wheel” and “Drawer” layouts are gone. “Unroll” lays it flat whenever you like.</p></div>
     </section>
 
+    <details class="plus"><summary>Earlier versions</summary>
     <h3 class="version-avant">Version 1.0.8 · <time datetime="2026-12-28">28 December 2026</time></h3>
     <section class="grille paire">
       <div class="carte"><h3>Lighter</h3><p>In some cases, the small globe at rest used too much processor time. This is fixed, and it looks exactly the same.</p></div>
@@ -132,6 +137,7 @@
       <div class="carte cyan"><h3>Lighter</h3><p>The resting globe needs about half the processor power, and looks exactly the same. Windows session locked: it takes a break.</p></div>
       <div class="carte rose"><h3>It hides during a movie</h3><p>Full-screen movie, game or presentation: the small ball hides, then comes back by itself.</p></div>
     </section>
+    </details>
 
     <h2>The globe <span class="neon">on video</span></h2>
     <figure style="max-width:760px;margin:1rem auto 0"><video src="video/globe-30s-en-16-9.mp4" poster="video/globe-30s-en-16-9.jpg" controls playsinline preload="none" style="width:100%;border-radius:18px" aria-label="32-second video with music: a Windows 11 desktop full of icons, then the navigation globe in a corner, holding apps, folders and websites"></video><figcaption class="legende">“Is your desktop a mess?”, 32 seconds · <a href="https://youtu.be/dSTnIi23-z8">also on YouTube</a></figcaption></figure>

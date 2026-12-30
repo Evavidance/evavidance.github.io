@@ -19,26 +19,26 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Eva", "alternateName": "EvaViDance assistante vocale", "description": "Assistante vocale qui fonctionne dans le téléphone : messages lus dans l'oreillette, appels, minuteurs, mode réunion, pilotage des applis, mains libres.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android 10 ou plus récent", "url": "https://evavidance.github.io/eva.html", "downloadUrl": "https://play.google.com/store/apps/details?id=com.evavidance.eva", "image": "https://evavidance.github.io/img/partage-testeurs.jpg", "inLanguage": "fr", "publisher": {"@type": "Organization", "@id": "https://evavidance.github.io/#organisation", "name": "EvaViDance", "alternateName": ["Eva Vi Dance", "Eva ViDance"], "url": "https://evavidance.github.io/", "logo": "https://evavidance.github.io/img/eva-embleme.webp", "email": "evavidance@outlook.com", "sameAs": ["https://github.com/Evavidance", "https://www.youtube.com/@danieltecher"]}}</script>
   <link rel="icon" href="img/eva-embleme.webp">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="horizon.css?v=1">
 </head>
 <body>
   <header class="entete">
     <a class="marque" href="index.html"><img src="img/eva-embleme.webp" alt=""><span>Eva<b>Vi</b>Dance</span></a>
     <nav>
       <a href="index.html">Accueil</a>
-      <a href="eva.html" aria-current="page">Eva</a>
-      <a href="vitrines.html">Vitrines</a>
       <a href="globe-de-navigation-windows.html">Globe PC</a>
+      <a href="vitrines.html">Vitrines</a>
+      <a href="eva.html" aria-current="page">Eva</a>
       <a href="testeurs.html">Testeurs</a>
       <a href="nouveautes.html">Nouveautés</a>
-      <a href="confidentialite-eva.html">Confidentialité</a>
       <a href="mentions.html">Contact</a>
     </nav>
   </header>
-  <script src="globe-haut.js?v=13"></script>
+  <script src="globe-haut.js?v=14"></script>
 
   <main>
     <section class="duo">
-      <img class="portrait" src="img/eva-debout.webp" alt="Eva, cheveux violets et casque, en veste noire aux lignes néon">
+      <img class="portrait voix" src="img/eva-voix.svg" width="600" height="600" alt="Une sphère de verre traversée par une onde de voix">
       <div>
         <a class="etiquette" href="testeurs.html">En test sur Google Play · deviens testeur</a>
         <h1><span class="neon">Eva</span>, ta voix suffit</h1>
@@ -47,6 +47,9 @@
         <a class="bouton" href="#tout">Tout ce qu'elle sait faire</a>
       </div>
     </section>
+
+    <figure class="eva-film seule"><video src="video/eva-messages.mp4?v=2" poster="video/eva-messages.jpg?v=2" controls playsinline preload="none" width="1080" height="1920" aria-label="Vidéo de 34 secondes avec le son : Eva annonce un message de Paul, le lit, propose de répondre, relit la réponse et l’envoie ; puis un appel de Marie et un itinéraire, à la voix"></video></figure>
+    <p class="legende centre">Eva en 34 secondes, avec le son. Dialogue reconstitué, avec sa vraie voix et ses vraies phrases.</p>
 
     <h2>Tes messages, <span class="neon">directement dans l'oreillette</span></h2>
     <div class="dialogue">
@@ -103,8 +106,7 @@
     </div>
     <p class="legende">Eva pose elle-même le fond, les roues et les globes de <a href="vitrines.html">Vitrines</a>. Tes icônes et tes dossiers restent à leur place.</p>
 
-    <h2>En vidéo</h2>
-    <figure class="video-vedette"><div class="telephone"><video src="video/eva-voix.mp4" poster="video/eva-voix.jpg" controls playsinline preload="none" aria-label="Vidéo : des demandes à la voix et les réponses d'Eva, l'heure, une recherche Google, un minuteur, les Paramètres, la lampe torche"></video></div><figcaption class="legende">▶ Eva à la voix, 51 s, avec le son : l'heure, une recherche, un minuteur, les Paramètres, la batterie, la lampe<br>Ce que tu vois : des commandes dites à la voix, transcrites, reconnues, puis exécutées. <a href="#mode-commandes">Comment ça marche</a></figcaption></figure>
+
   </main>
 
   <footer>

@@ -24,23 +24,23 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Toutes tes applications dans une seule sphère ! (PC et téléphone)", "description": "Toutes tes applications et toutes tes pages dans une seule sphère : le Globe de navigation sur Windows 10 et 11 ; sur Android, la boule de Vitrines roule quand on penche le téléphone et arrive quand on le secoue (avec Vitrines et Eva).", "thumbnailUrl": "https://evavidance.github.io/video/toutes-tes-applis-16-9.jpg?v=2", "uploadDate": "2026-12-29", "duration": "PT58S", "contentUrl": "https://evavidance.github.io/video/toutes-tes-applis-16-9.mp4?v=2", "embedUrl": "https://www.youtube.com/embed/Bx9eQcJwWCI"}</script>
   <link rel="icon" href="img/eva-embleme.webp">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="horizon.css?v=1">
 </head>
 <body>
   <header class="entete">
     <a class="marque" href="index.html"><img src="img/eva-embleme.webp" alt=""><span>Eva<b>Vi</b>Dance</span></a>
     <nav>
       <a href="index.html">Accueil</a>
-      <a href="eva.html">Eva</a>
-      <a href="vitrines.html">Vitrines</a>
       <a href="globe-de-navigation-windows.html" aria-current="page">Globe PC</a>
+      <a href="vitrines.html">Vitrines</a>
+      <a href="eva.html">Eva</a>
       <a href="testeurs.html">Testeurs</a>
       <a href="nouveautes.html">Nouveautés</a>
-      <a href="confidentialite-globe-windows.html">Confidentialité</a>
       <a href="mentions.html">Contact</a>
       <a href="windows-navigation-globe.html" hreflang="en" lang="en">English</a>
     </nav>
   </header>
-  <script src="globe-haut.js?v=13"></script>
+  <script src="globe-haut.js?v=14"></script>
 
   <main>
     <section class="bandeau">
@@ -48,16 +48,19 @@
       <h1>Globe de navigation <span class="neon">pour Windows</span></h1>
       <p class="sous-titre" style="font-weight:700;color:var(--texte);font-size:1.3rem">Tes applications et tes dossiers dans une sphère.<br><span class="neon">Tu la fais rouler à la souris, tu lances.</span></p>
       <figure class="pub-tete" id="pub"><video src="video/toutes-tes-applis-16-9.mp4?v=2" poster="video/toutes-tes-applis-16-9.jpg?v=2" autoplay muted loop playsinline preload="auto" width="1920" height="1080" style="height:auto" aria-label="Vidéo de 58 secondes avec musique : des pages d'icônes sur un téléphone, un bureau Windows encombré, puis toutes les applis se rangent dans une seule sphère ; sur Android, on penche et elle roule, on descend vite et ça s'ouvre, une petite secousse et elle revient (avec Vitrines et Eva) ; sur PC, applis, dossiers et sites dans le Globe de navigation, avec plus de 60 globes"></video></figure>
-      <button class="son-pub" type="button" style="position:static;display:block;margin:1.2rem auto 0">🔊 Regarder avec le son</button>
+      <button class="son-pub" type="button" style="position:static;display:block;margin:1.2rem auto 0">Regarder avec le son</button>
       <p class="legende centre">Toutes tes applications dans une seule sphère, en 58 secondes · <a href="https://youtu.be/Bx9eQcJwWCI">aussi sur YouTube</a></p>
       <p style="font-size:1.25rem;margin:1rem 0 0"><b><i>© Daniel Técher — concepteur et créateur du globe de navigation.</i></b><br><span class="legende">Création : décembre 2026</span></p>
-      <div class="ctas"><a class="cta-geant store" href="https://apps.microsoft.com/detail/9NS1SNRHSB27?hl=fr-FR">🪟 Télécharger sur le Microsoft Store</a></div>
+      <div class="ctas"><a class="cta-geant store" href="https://apps.microsoft.com/detail/9NS1SNRHSB27?hl=fr-FR">Télécharger sur le Microsoft Store</a></div>
       <p class="prix"><b>Un seul achat.</b> Mises à jour gratuites.</p>
       <p class="legende">Un souci avec le globe ? <a href="mentions.html">Écris-moi</a>, je te réponds personnellement.</p>
     </section>
 
     <p class="centre"><a class="bouton video" href="ranger-bureau-windows.html">Bureau en désordre ? 7 façons de le ranger</a></p>
     <p class="centre">À lire aussi : <a href="cacher-icones-bureau-windows.html">cacher les icônes du bureau</a> · <a href="lanceur-applications-windows.html">quel lanceur d'applications choisir ?</a></p>
+
+    <section class="sobres" aria-label="Quelques globes"><div class="choix"><button type="button" data-g="diamant" aria-pressed="false"><i style="background-image:url(video/jours-diamant.jpg)"></i>Diamant noir</button><button type="button" data-g="fume" aria-pressed="false"><i style="background-image:url(video/jours-fume.jpg)"></i>Verre fumé</button><button type="button" data-g="eclipse" aria-pressed="false"><i style="background-image:url(video/jours-eclipse.jpg)"></i>Éclipse</button><button type="button" data-g="hexagones" aria-pressed="false"><i style="background-image:url(video/jours-hexagones.jpg)"></i>Hexagones</button><button type="button" data-g="kintsugi" aria-pressed="false"><i style="background-image:url(video/jours-kintsugi.jpg)"></i>Kintsugi</button><button type="button" data-g="terreneon" aria-pressed="false"><i style="background-image:url(video/jours-terreneon.jpg)"></i>Terre néon</button><button type="button" data-g="neon" aria-pressed="false"><i style="background-image:url(video/jours-neon.jpg)"></i>Néon</button></div><p class="legende centre">Touche un globe, il tourne. Plus de 60 au choix.</p></section>
+    <script>(function(){var s=document.querySelector(".sobres"),l=s.querySelectorAll("button"),calme=matchMedia("(prefers-reduced-motion:reduce)").matches;function va(b){l.forEach(function(x){var v=x.querySelector("video");x.setAttribute("aria-pressed",x===b);if(x!==b&&v)v.pause()});var i=b.querySelector("i"),v=i.querySelector("video");if(!v){v=document.createElement("video");v.muted=v.loop=v.playsInline=true;v.setAttribute("playsinline","");v.src="video/jours-"+b.dataset.g+".mp4";i.append(v)}var p=v.play();if(p)p.catch(function(){})}l.forEach(function(b){b.onclick=function(){va(b)};b.onpointerenter=function(e){if(e.pointerType==="mouse")va(b)}});if(!calme&&"IntersectionObserver" in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();va(l[0])}},{threshold:.4});o.observe(s)}})()</script>
 
     <h2 id="deployer" style="scroll-margin-top:7rem">Nouveau : il se <span class="neon">déploie !</span></h2>
     <p class="sous-titre centre">Un clic sur « Déployer », ou la touche F11 : le globe roule sur l'écran et pose tes applis bien à plat. Encore un clic, et il redevient un globe.</p>
@@ -68,9 +71,9 @@
     <style>
     .jsi{position:relative;aspect-ratio:16/9;max-width:1000px;margin:1rem auto 0;overflow:hidden;border-radius:14px;container-type:inline-size;background:#14101f url(video/jours-diamant.jpg) center/cover;color:#fff}
     .jsi video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;border:0;border-radius:0;margin:0}
-    .jsi .jp{position:absolute;left:5cqw;top:23cqw;width:27cqw;box-sizing:border-box;background:#fff;color:#17122b;border:.5cqw solid #ffc91f;border-radius:1.2cqw;text-align:center;padding:1.2cqw .6cqw 1cqw;box-shadow:0 1.4cqw 3cqw #000a;font-weight:900;line-height:1.15;margin:0;font-size:1.85cqw}
+    .jsi .jp{position:absolute;left:5cqw;top:23cqw;width:27cqw;box-sizing:border-box;background:#0a0c10e0;color:#f4f6f9;border:.3cqw solid #a8ea3c;border-radius:1.2cqw;text-align:center;padding:1.2cqw .6cqw 1cqw;box-shadow:0 1.4cqw 3cqw #000a;font-weight:900;line-height:1.15;margin:0;font-size:1.85cqw}
     .jsi .jn{display:block;width:fit-content;min-width:13.5cqw;box-sizing:border-box;margin:.6cqw auto .8cqw;padding:0 1.4cqw .9cqw;background:#17122b;color:#b6ff4a;border-radius:.8cqw;font-size:9cqw;line-height:1.05;font-variant-numeric:tabular-nums}
-    .jsi .jj{display:block;color:#38800f;font-size:2.12cqw}.jsi .jr{display:block;font-size:1.3cqw;font-weight:600;color:#544e69;margin-top:.4cqw}
+    .jsi .jj{display:block;color:#a8ea3c;font-size:2.12cqw}.jsi .jr{display:block;font-size:1.3cqw;font-weight:600;color:#a3acba;margin-top:.4cqw}
     .jsi .jb{position:absolute;left:0;right:0;bottom:0;height:3cqw;background:#15121fe0;border-top:1px solid #ffffff22;display:flex;align-items:center;justify-content:center;gap:1cqw}
     .jsi .jw{width:1.6cqw;height:1.6cqw;display:grid;grid-template-columns:1fr 1fr;gap:.12cqw}.jsi .jw i{background:linear-gradient(135deg,#7fd6ff,#1e8df0);border-radius:.1cqw}
     .jsi .js{width:14cqw;height:1.8cqw;border-radius:1cqw;background:#ffffff1f;font-size:.8cqw;line-height:1.75cqw;padding-left:.9cqw;color:#ffffffc0;box-sizing:border-box}
@@ -121,10 +124,10 @@
       <div class="carte"><h3>Tes disques et dossiers</h3><p>Parcours aussi tes disques et tes dossiers : chaque dossier s'ouvre en globe dans le globe.</p></div>
     </section>
 
-    <h2>Plein de globes <span class="neon">(+ de 60 !)</span></h2>
+    <h2>Plus de 60 <span class="neon">globes</span></h2>
     <p class="sous-titre centre">Réduit, le globe se range dans un coin du bureau, avec des décors animés et une brume en flamme.</p>
-    <figure style="margin:1rem auto 0;max-width:1000px"><img src="img/globe-navigation-windows-flamme.jpg" alt="Quatre globes réduits dans leur brume en flamme rouge (hexagones, planète à anneau, soleil, kintsugi) et le globe ouvert en verre rouge à droite" style="width:100%;border-radius:18px" loading="lazy"><figcaption class="legende">La brume en flamme</figcaption></figure>
     <figure style="margin:1.5rem auto 0;max-width:1000px"><img src="img/globe-navigation-windows-sobres.jpg" alt="Les décors sobres du globe : fil de fer, verre fumé, chrome noir, matrice de points, carbone néon, éclipse, hexagones, kintsugi et d'autres" style="width:100%;border-radius:18px" loading="lazy"><figcaption class="legende">Décors sobres</figcaption></figure>
+    <figure style="margin:1rem auto 0;max-width:1000px"><img src="img/globe-navigation-windows-flamme.jpg" alt="Quatre globes réduits dans leur brume en flamme rouge (hexagones, planète à anneau, soleil, kintsugi) et le globe ouvert en verre rouge à droite" style="width:100%;border-radius:18px" loading="lazy"><figcaption class="legende">La brume en flamme</figcaption></figure>
     <figure style="margin:1.5rem auto 0;max-width:1000px"><img src="img/globe-navigation-windows-planetes.jpg" alt="Les décors planètes et futur du globe : planète à anneau, lune, Mars, soleil, océan tempête, hologramme, plasma, stations orbitales" style="width:100%;border-radius:18px" loading="lazy"><figcaption class="legende">Décors planètes et futur</figcaption></figure>
 
     <h2>Simple et <span class="neon">léger</span></h2>
@@ -143,6 +146,7 @@
       <div class="carte"><h3>Le globe reste un globe</h3><p>Les présentations « Roue » et « Tiroir » sont retirées. « Déployer » le met à plat quand tu veux.</p></div>
     </section>
 
+    <details class="plus"><summary>Versions précédentes</summary>
     <h3 class="version-avant">Version 1.0.8 · <time datetime="2026-12-28">28 décembre 2026</time></h3>
     <section class="grille paire">
       <div class="carte"><h3>Plus économe</h3><p>Dans certains cas, la petite boule au repos utilisait trop le processeur. C'est corrigé, sans rien changer à son apparence.</p></div>
@@ -192,6 +196,7 @@
       <div class="carte"><h3>Le mode d'emploi intégré</h3><p>Un bouton « ? » explique tout le globe, dans les 6 langues.</p></div>
       <div class="carte"><h3>Diamant noir et son « Futur »</h3><p>Le globe s'ouvre sur le Diamant noir vert, avec le son « Futur ».</p></div>
     </section>
+    </details>
 
     <h2>Du téléphone au <span class="neon">PC</span></h2>
     <div class="boule-pc" style="display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:center;margin:1rem auto 0;max-width:900px">

@@ -11,7 +11,7 @@
   <meta property="og:url" content="https://evavidance.github.io/">
   <meta property="og:title" content="EvaViDance — le Globe de navigation pour Windows, Vitrines et Eva pour Android">
   <meta property="og:description" content="Tes applis dans un globe : sur ton PC Windows avec le Globe de navigation, sur ton Android avec Vitrines. Et Eva commande ton téléphone à la voix. Conçu et créé par Daniel Técher, EvaViDance (Eva Vi Dance).">
-  <meta property="og:image" content="https://evavidance.github.io/img/partage-accueil.jpg">
+  <meta property="og:image" content="https://evavidance.github.io/img/partage-horizon.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="fr_FR">
@@ -19,34 +19,39 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://evavidance.github.io/#organisation", "name": "EvaViDance", "alternateName": ["Eva Vi Dance", "Eva ViDance"], "url": "https://evavidance.github.io/", "logo": "https://evavidance.github.io/img/eva-embleme.webp", "email": "evavidance@outlook.com", "sameAs": ["https://github.com/Evavidance", "https://www.youtube.com/@danieltecher"]}, {"@type": "WebSite", "@id": "https://evavidance.github.io/#site", "name": "EvaViDance", "alternateName": "Eva Vi Dance", "url": "https://evavidance.github.io/", "inLanguage": "fr", "publisher": {"@id": "https://evavidance.github.io/#organisation"}}]}</script>
   <link rel="icon" href="img/eva-embleme.webp">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="horizon.css?v=1">
 </head>
 <body>
   <header class="entete">
     <a class="marque" href="index.html"><img src="img/eva-embleme.webp" alt=""><span>Eva<b>Vi</b>Dance</span></a>
     <nav>
       <a href="index.html" aria-current="page">Accueil</a>
-      <a href="eva.html">Eva</a>
-      <a href="vitrines.html">Vitrines</a>
       <a href="globe-de-navigation-windows.html">Globe PC</a>
+      <a href="vitrines.html">Vitrines</a>
+      <a href="eva.html">Eva</a>
       <a href="testeurs.html">Testeurs</a>
       <a href="nouveautes.html">Nouveautés</a>
-      <a href="confidentialite-vitrines.html">Confidentialité</a>
       <a href="mentions.html">Contact</a>
       <a href="windows-navigation-globe.html" hreflang="en" lang="en">English</a>
     </nav>
   </header>
-  <script src="globe-haut.js?v=13"></script>
+  <section class="ouverture"><h1>Toutes tes applications.<br><span class="neon">Dans une seule sphère.</span></h1><p>Le Globe de navigation pour Windows. Et Vitrines, pour Android.</p><p class="ctas"><a class="cta-geant store" href="https://apps.microsoft.com/detail/9NS1SNRHSB27?hl=fr-FR">Voir sur le Microsoft Store</a><a class="cta-geant" href="#film">Voir le film</a></p></section>
+  <script src="globe-haut.js?v=14"></script>
 
   <main>
     <section class="bandeau pub-choc" id="pub">
-      <p class="pastille-nouveau">Nouveau · PC + Android</p>
-      <h1 class="titre-long">Windows devrait avoir <span class="neon">d'office ce pack !</span></h1>
+      <h2 class="titre-long" id="film" style="scroll-margin-top:7rem">Le film, en 58 secondes</h2>
       <figure class="pub-tete"><video src="video/toutes-tes-applis-16-9.mp4?v=2" poster="video/toutes-tes-applis-16-9.jpg?v=2" autoplay muted loop playsinline preload="auto" width="1920" height="1080" style="height:auto" aria-label="Vidéo de 58 secondes avec musique : des pages d'icônes sur un téléphone, un bureau Windows encombré, puis toutes les applis se rangent dans une seule sphère ; sur Android, on penche et elle roule, on descend vite et ça s'ouvre, une petite secousse et elle revient (avec Vitrines et Eva) ; sur PC, applis, dossiers et sites dans le Globe de navigation, avec plus de 60 globes"></video></figure>
-      <button class="son-pub" type="button" style="position:static;display:block;margin:1.2rem auto 0">🔊 Regarder avec le son</button>
+      <button class="son-pub" type="button" style="position:static;display:block;margin:1.2rem auto 0">Regarder avec le son</button>
       <p class="legende centre">Toutes tes applications dans une seule sphère, en 58 secondes · <a href="https://youtu.be/Bx9eQcJwWCI">aussi sur YouTube</a></p>
-      <ul class="puces-choc"><li>Plein de globes (+ de 60 !)</li><li>Toutes tes applis rangées toutes seules</li><li>Sur Android : sans toucher l'écran</li></ul>
-      <div class="ctas"><a class="cta-geant" href="testeurs.html#rejoindre">📱 Deviens testeur Android · gratuit</a><a class="cta-geant store" href="https://apps.microsoft.com/detail/9NS1SNRHSB27?hl=fr-FR">🪟 Le Globe PC sur le Microsoft Store</a></div>
+      <ul class="puces-choc"><li>Plus de 60 globes</li><li>Toutes tes applis rangées toutes seules</li><li>Sur Android : sans toucher l'écran</li></ul>
+      <div class="ctas"><a class="cta-geant" href="testeurs.html#rejoindre">Deviens testeur Android · gratuit</a><a class="cta-geant store" href="https://apps.microsoft.com/detail/9NS1SNRHSB27?hl=fr-FR">Le Globe PC sur le Microsoft Store</a></div>
     </section>
+    <section class="sobres" aria-label="Quelques globes"><div class="choix"><button type="button" data-g="diamant" aria-pressed="false"><i style="background-image:url(video/jours-diamant.jpg)"></i>Diamant noir</button><button type="button" data-g="fume" aria-pressed="false"><i style="background-image:url(video/jours-fume.jpg)"></i>Verre fumé</button><button type="button" data-g="eclipse" aria-pressed="false"><i style="background-image:url(video/jours-eclipse.jpg)"></i>Éclipse</button><button type="button" data-g="hexagones" aria-pressed="false"><i style="background-image:url(video/jours-hexagones.jpg)"></i>Hexagones</button><button type="button" data-g="kintsugi" aria-pressed="false"><i style="background-image:url(video/jours-kintsugi.jpg)"></i>Kintsugi</button><button type="button" data-g="terreneon" aria-pressed="false"><i style="background-image:url(video/jours-terreneon.jpg)"></i>Terre néon</button><button type="button" data-g="neon" aria-pressed="false"><i style="background-image:url(video/jours-neon.jpg)"></i>Néon</button></div><p class="legende centre">Touche un globe, il tourne. Plus de 60 au choix.</p></section>
+    <script>(function(){var s=document.querySelector(".sobres"),l=s.querySelectorAll("button"),calme=matchMedia("(prefers-reduced-motion:reduce)").matches;function va(b){l.forEach(function(x){var v=x.querySelector("video");x.setAttribute("aria-pressed",x===b);if(x!==b&&v)v.pause()});var i=b.querySelector("i"),v=i.querySelector("video");if(!v){v=document.createElement("video");v.muted=v.loop=v.playsInline=true;v.setAttribute("playsinline","");v.src="video/jours-"+b.dataset.g+".mp4";i.append(v)}var p=v.play();if(p)p.catch(function(){})}l.forEach(function(b){b.onclick=function(){va(b)};b.onpointerenter=function(e){if(e.pointerType==="mouse")va(b)}});if(!calme&&"IntersectionObserver" in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();va(l[0])}},{threshold:.4});o.observe(s)}})()</script>
+
+    <section class="parle"><div><h2>Et sur ton téléphone,<br><span class="neon">tu parles.</span></h2><p>Un message arrive. Eva te le lit, te propose de répondre, et envoie quand tu dis « valider ». Le téléphone reste dans ta poche.</p><p class="ctas"><a class="cta-geant" href="eva.html">Découvrir Eva</a></p></div><figure class="eva-film"><video src="video/eva-messages.mp4?v=2" poster="video/eva-messages.jpg?v=2" controls playsinline preload="none" width="1080" height="1920" aria-label="Vidéo de 34 secondes avec le son : Eva annonce un message de Paul, le lit, propose de répondre, relit la réponse et l’envoie ; puis un appel de Marie et un itinéraire, à la voix"></video></figure></section>
+
     <section class="trio" aria-label="Les trois applis">
       <article class="carte cyan" id="globe-pc">
         <a class="visuel" href="globe-de-navigation-windows.html"><img src="img/globe-windows-ouvert.jpg" width="900" height="1000" alt="Le Globe de navigation ouvert sur Windows : le dossier « Mes sites » au centre, les applis et leurs familles autour" loading="lazy"></a>
@@ -65,7 +70,7 @@
         <a class="bouton" href="vitrines.html">Découvrir Vitrines</a>
       </article>
       <article class="carte rose" id="eva">
-        <a class="visuel" href="eva.html"><img src="img/eva-debout.webp" alt="Eva, cheveux violets et casque, en veste noire aux lignes néon" loading="lazy"></a>
+        <a class="visuel" href="eva.html"><img src="img/eva-voix.svg" width="600" height="600" alt="Une sphère de verre traversée par une onde de voix" loading="lazy"></a>
         <span class="etiquette" style="align-self:center">Android · en test sur Google Play</span>
         <h2>Eva</h2>
         <p class="promesse">Tu parles, ton téléphone obéit.</p>
@@ -89,6 +94,8 @@
       <div class="carte"><h3>Simple pour tous</h3><p>Tu parles normalement. Des écrans clairs, de gros boutons, des réglages en mots simples.</p></div>
       <div class="carte"><h3>Léger</h3><p>Rien ne tourne pour rien : on ménage la batterie, la mémoire et les téléphones modestes.</p></div>
     </section>
+
+    <section class="auteur"><p><b>Conçu et créé par Daniel Técher.</b><br>Une question, un projet ? <a href="mentions.html">Écris-moi</a>.</p></section>
 
     <p class="legende mention-boule" style="max-width:760px;margin:2rem auto 0">Globe de navigation pour Windows, et boule d’applis à dossiers avec son système de navigation au pouce dans les dossiers : applications, code, visuels et vidéos © 2026 Daniel Técher — EvaViDance. Tous droits réservés : toute reproduction sans accord est interdite.</p>
   </main>

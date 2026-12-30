@@ -1,0 +1,82 @@
+/* 30/12/2026 : habillage « Horizon », choisi par Daniel. Se charge après style.css. Retour arrière : retirer cette feuille. */
+a{text-underline-offset:3px}
+.entete{background:rgba(12,19,34,.9)}
+.marque{letter-spacing:.02em}.marque img{filter:saturate(.35) hue-rotate(-40deg)}
+nav a:hover,nav a[aria-current]{text-shadow:none;color:var(--violet)}
+h1,h2{letter-spacing:-.015em}h2{font-size:1.75rem;margin-top:3.6rem}
+h1 .neon,h2 .neon{background:none;color:var(--violet)}
+.carte,.telephone,.telephone.cyan,.telephone.rose,.telephone.vert,.telephone.rouge,.video-vedette .telephone,.video-vedette.ouverture .telephone{box-shadow:none;border-color:var(--bord)}
+.telephone,.telephone.cyan,.telephone.rose,.telephone.vert,.telephone.rouge,.video-vedette .telephone{border-width:1px;background:#070b15;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.carte,.carte.cyan,.carte.rose{border-color:var(--bord);border-radius:14px}
+.bandeau img.embleme,.duo img.portrait{filter:none;box-shadow:none}
+main figure video,main figure img{box-shadow:0 18px 50px rgba(0,0,0,.45)!important;border-radius:14px!important}
+.bouton,.bouton.video{border:1px solid rgba(168,234,60,.55);box-shadow:none;border-radius:10px}
+.bouton:hover{background:var(--violet);color:#0c1322}
+.etiquette{border:0;padding:0;color:var(--violet);font-weight:600;letter-spacing:.02em}
+.pastille-nouveau{background:none;box-shadow:none;color:var(--violet);padding:0;letter-spacing:.12em;font-size:.8rem}
+.pub-tete{background:var(--bord);padding:1px;animation:none;box-shadow:0 24px 70px rgba(0,0,0,.5);border-radius:15px}
+.son-pub{animation:none;background:none;color:#fff;border:1px solid rgba(255,255,255,.45);box-shadow:none;border-radius:10px;font-weight:600;font-size:1rem;padding:.7rem 1.3rem}
+.son-pub:hover{border-color:var(--violet);color:var(--violet)}
+.cta-geant,.cta-geant.store{animation:none;border-radius:12px;box-shadow:none;font-size:1.1rem;font-weight:700;padding:.95rem 1.7rem}
+.cta-geant.store{background:var(--violet);color:#0c1322}.cta-geant.store:hover{color:#0c1322}
+.cta-geant{background:none;color:#fff;border:1px solid rgba(255,255,255,.45)}.cta-geant.store{border-color:var(--violet)}.cta-geant:hover{color:#fff}
+.puces-choc{gap:.4rem 0}.puces-choc li{background:none;border:0;border-radius:0;padding:0 1.1rem;font-weight:600;color:var(--doux)}
+.puces-choc li+li{border-left:1px solid var(--bord)}
+.bulle.toi{background:#24365c}.bulle.eva{background:rgba(168,234,60,.08);border-color:rgba(168,234,60,.35)}
+.etape-num{background:var(--violet);color:#0c1322}
+.note{background:rgba(168,234,60,.06)}.texte p,.texte li{color:#d5ddec}
+.attention{border:1px solid rgba(251,191,36,.6);border-radius:12px;background:rgba(251,191,36,.07);font-size:1rem}
+/* globe du site */
+.gs-pub{background:#14213d!important;border:1px solid rgba(168,234,60,.55)!important;box-shadow:none!important;border-radius:16px!important}
+.gs-pub i{background:#0c1322!important;box-shadow:none!important}.gs-pub span,.gs-acc span{color:var(--doux)!important}
+.gs-acc button{background:none!important;border:1px solid rgba(255,255,255,.4)!important;border-radius:12px!important;font-weight:600!important}
+.gs-b{background:radial-gradient(circle at 35% 30%,#24365c,#05080f 75%)!important;box-shadow:0 0 0 1px rgba(255,255,255,.14),0 20px 60px rgba(0,0,0,.55),0 0 50px rgba(168,234,60,.12)!important}
+.gs button{background:#14213d!important}
+/* Eva : la voix d'abord */
+.duo img.portrait.voix{width:min(100%,420px);border-radius:0;box-shadow:none}
+.trio .visuel img[src$=".svg"]{height:270px;width:270px;border-radius:0}
+.marque img{filter:grayscale(1) brightness(1.25)}
+/* les personnages passent en fin de défilé */
+.defile figure:has(img[src*=moto]),.defile figure:has(img[src*=velo]),.defile figure:has(img[src*=monoroue]){order:9}
+@media(max-width:860px){.trio .visuel img[src$=".svg"]{height:215px;width:215px}}
+
+.ouverture{text-align:center;padding:2.2rem 1rem .6rem}.ouverture h1{font-size:clamp(1.85rem,5vw,3.4rem);margin:0}.ouverture h1 .neon{white-space:nowrap}.ouverture p{color:var(--doux);font-size:1.15rem;margin:.7rem 0 0}.ouverture .ctas{margin-top:1.1rem}.ouverture .cta-geant{font-size:1rem;padding:.75rem 1.3rem}
+.gs-acc b{font-size:1.15rem!important;font-weight:600}
+.auteur{margin:3.4rem auto 0;text-align:center;font-size:1.15rem;border-top:1px solid var(--bord);padding-top:2rem}.auteur p{margin:0}
+@media(max-width:700px){.ouverture{padding-top:1.4rem}.ouverture .ctas{gap:.6rem}.ouverture .cta-geant{padding:.7rem 1rem;font-size:.95rem}}
+/* 3 : l'horizon. Le globe devant la montagne, noir et blanc, une touche de vert. */
+:root{--fond:#0a0c10;--carte:#12151b;--texte:#f4f6f9;--doux:#a3acba;--violet:#fff;--cyan:#d8dee8;--rose:#fff;--bord:rgba(255,255,255,.14)}
+body{background:linear-gradient(180deg,rgba(10,12,16,.35) 0,rgba(10,12,16,.15) 340px,rgba(10,12,16,.55) 620px,#0a0c10 900px),url(img/horizon.webp) 50% 0/max(100%,1300px) 900px no-repeat,#0a0c10}
+.entete{background:rgba(10,12,16,.55);border:0}.marque span b{color:#a8ea3c}nav a{color:#dfe4ec}nav a:hover,nav a[aria-current]{color:#fff;border-bottom:2px solid #a8ea3c}
+.gs-acc{text-shadow:0 2px 16px rgba(0,0,0,.6)}.gs-acc span{color:#eef1f6!important}
+.gs-pub{background:rgba(10,12,16,.65)!important;border-color:rgba(255,255,255,.3)!important}
+h1 .neon,h2 .neon{color:inherit;border-bottom:.09em solid #a8ea3c}
+.bouton,.bouton.video{border-color:rgba(255,255,255,.35)}.bouton:hover{background:#fff;color:#0a0c10}
+.cta-geant.store{background:#fff;border-color:#fff;color:#0a0c10}.cta-geant.store:hover{color:#0a0c10}
+.etiquette{color:#a8ea3c}.carte,.carte.cyan,.carte.rose{border-radius:4px}.pastille-nouveau{color:#a8ea3c}
+
+.ouverture{text-shadow:0 2px 18px rgba(0,0,0,.65)}.ouverture p{color:#f1f3f7}.ouverture .cta-geant{text-shadow:none;background:rgba(10,12,16,.45)}.ouverture .cta-geant.store{background:#a8ea3c;border-color:#a8ea3c;color:#0a0c10}
+body:not(:has(.ouverture)){background:linear-gradient(180deg,rgba(10,12,16,.62) 0,rgba(10,12,16,.72) 420px,#0a0c10 760px),url(img/horizon.webp) 50% 0/max(100%,1300px) 900px no-repeat,#0a0c10}
+body:not(:has(.ouverture)) main>:first-child{--doux:#e3e7ee}
+.carte{border-color:var(--bord)!important}
+main .carte p{color:var(--doux)}
+/* les globes sobres : on en touche un, il tourne */
+.sobres{padding:2.6rem 0 0}.sobres .choix{display:grid;grid-template-columns:repeat(7,1fr);gap:.8rem}
+.sobres button{font:inherit;font-size:.9rem;color:var(--doux);background:none;border:0;padding:0;cursor:pointer;white-space:nowrap}
+.sobres i{position:relative;display:block;aspect-ratio:1;width:min(100%,132px);margin:0 auto .5rem;border-radius:50%;overflow:hidden;background-size:560%;background-position:79.5% 64%;transition:transform .25s}
+.sobres i video{position:absolute;width:560%;height:auto;left:-365.7%;top:-137.6%;max-width:none;display:block}
+.sobres button:hover i,.sobres [aria-pressed=true] i{transform:scale(1.1)}.sobres [aria-pressed=true]{color:#fff}
+.sobres .legende{margin-top:1.1rem}
+details.plus{border-radius:6px;background:var(--carte)}
+@media(max-width:700px){.sobres .choix{grid-template-columns:repeat(7,92px);overflow-x:auto;padding:8px 6px 10px;margin:0 -1.2rem;padding-left:1.2rem;scrollbar-width:none}.puces-choc li+li{border:0}}
+@media(prefers-reduced-motion:reduce){.sobres i{transition:none}}
+.parle{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;margin:5rem 0 4rem}.parle h2{font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.12;margin:0 0 1.1rem;text-align:left}.parle p{font-size:1.2rem;color:var(--doux)}.parle .ctas{justify-content:flex-start}
+.eva-film{margin:0 auto;width:min(100%,380px)}.eva-film video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:26px;background:#07090d;box-shadow:0 0 0 1px var(--bord),0 30px 90px rgba(168,234,60,.13)}.eva-film.seule{margin-top:3rem}
+main .cta-geant.store{background:#a8ea3c!important;border-color:#a8ea3c!important;color:#0a0c10!important}
+.attention{background:var(--carte)!important;border-color:var(--bord)!important}.attention b{color:#fff!important}
+/* l'arrivée : le message, puis le globe se pose */
+@media(prefers-reduced-motion:no-preference){.ouverture>*{animation:monte .8s cubic-bezier(.2,.8,.2,1) both}.ouverture>:nth-child(2){animation-delay:.12s}.ouverture>:nth-child(3){animation-delay:.22s}@keyframes monte{from{opacity:0;transform:translateY(26px)}}}
+@media(max-width:800px){.parle{grid-template-columns:1fr;gap:1.8rem;text-align:center;margin:3.4rem 0 3rem}.parle h2{text-align:center}.parle .ctas{justify-content:center}}
+.pub-tete.haute .son-pub{position:static!important;transform:none!important;display:block;margin:.9rem auto 1rem}
+.pub-tete.haute{height:auto!important}
+.pub-tete.haute{background:none!important;box-shadow:none!important}
