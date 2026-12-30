@@ -20,6 +20,8 @@ const T=en?{t:"Try the globe to browse here",s:"Tap it, spin it, tap a bubble.",
 .gs-b{position:absolute;inset:0;border-radius:50%;overflow:hidden;pointer-events:auto;cursor:pointer;outline-offset:4px;box-shadow:0 0 0 1px rgba(255,255,255,.16),0 6px 26px rgba(0,0,0,.6),0 0 30px rgba(120,70,240,.55)}
 .gs-b canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .gs-b.tire{cursor:grabbing}
+.gs,.gs *,.gs-pub,.gs-pub *,.gs-acc,.gs-acc *,.gs-voile{-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.gs-b:focus{outline:none}
 .gs-b:focus-visible,.gs button:focus-visible,.gs-pub:focus-visible,.gs-acc button:focus-visible{outline:3px solid #22d3ee}
 .gs button{position:absolute;top:-8px;width:44px;height:44px;padding:0;border-radius:50%;font:700 24px/1 system-ui,sans-serif;color:#fff;background:#1c1036;border:1px solid rgba(255,255,255,.35);cursor:pointer;pointer-events:auto}
 .gs button[hidden]{display:none}
