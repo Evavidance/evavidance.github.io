@@ -128,3 +128,5 @@ html,body{overflow-x:clip}
 .os-suite figure b{position:absolute;bottom:1rem;left:1rem;padding:.35rem .75rem;border:1px solid rgba(168,234,60,.6);border-radius:8px;background:rgba(7,9,13,.85);color:#fff;font-size:.95rem;font-weight:600}.os-suite .os-sous{color:var(--texte);margin-bottom:1.6rem}.os-suite .os-plus{color:var(--texte)}
 .os-journal ol{list-style:none;margin:0;padding:0}.os-journal li{display:grid;grid-template-columns:12rem 1fr;gap:1rem;padding:1.1rem 0;border-top:1px solid var(--bord);font-size:1.15rem}.os-journal time{color:#a8ea3c;font-weight:700}
 @media(max-width:700px){.os-idee,.os-marche,.os-suite,.os-journal{margin-top:4rem}.os-duo,.os-phrase,.os-marche .grille{grid-template-columns:1fr}.os-phrase{gap:1.2rem}.os-suite figure b{bottom:.5rem;left:.5rem;padding:.2rem .5rem;font-size:.8rem}.os-journal li{grid-template-columns:1fr;gap:.2rem}}
+/* Menu français sur téléphone : deux lignes, tout reste visible. */
+@media(max-width:640px){html[lang=fr] .entete nav{flex-wrap:wrap;justify-content:center;gap:.2rem .9rem;overflow:visible}}

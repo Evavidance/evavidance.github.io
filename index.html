@@ -19,7 +19,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://evavidance.github.io/#organisation", "name": "EvaViDance", "alternateName": ["Eva Vi Dance", "Eva ViDance"], "url": "https://evavidance.github.io/", "logo": "https://evavidance.github.io/img/eva-embleme.webp", "email": "evavidance@outlook.com", "sameAs": ["https://github.com/Evavidance", "https://www.youtube.com/@danieltecher"]}, {"@type": "WebSite", "@id": "https://evavidance.github.io/#site", "name": "EvaViDance", "alternateName": "Eva Vi Dance", "url": "https://evavidance.github.io/", "inLanguage": "fr", "publisher": {"@id": "https://evavidance.github.io/#organisation"}}]}</script>
   <link rel="icon" href="img/eva-embleme.webp">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="horizon.css?v=4">
+  <link rel="stylesheet" href="horizon.css?v=6">
 </head>
 <body>
   <header class="entete">
@@ -27,6 +27,7 @@
     <nav>
       <a href="index.html" aria-current="page">Accueil</a>
       <a href="globe-de-navigation-windows.html">Globe PC</a>
+      <a href="globe-os.html">Globe OS</a>
       <a href="vitrines.html">Vitrines</a>
       <a href="eva.html">Eva</a>
       <a href="testeurs.html">Testeurs</a>
@@ -61,6 +62,15 @@
       <ul class="puces-choc"><li>Plus de 60 globes</li><li>Toutes tes applis rangées toutes seules</li><li>Sur Android : sans toucher l'écran</li></ul>
       <div class="ctas"><a class="cta-geant" href="testeurs.html#rejoindre">Deviens testeur Android · gratuit</a><a class="cta-geant store" href="https://apps.microsoft.com/detail/9NS1SNRHSB27?hl=fr-FR">Le Globe PC sur le Microsoft Store</a></div>
     </section>
+    <section class="chantier" id="globe-os">
+      <h2>Globe OS</h2>
+      <p class="etat">En construction, bientôt disponible</p>
+      <figure class="pub-tete"><video src="video/globe-os.mp4" poster="video/globe-os.jpg?v=2" controls playsinline preload="none" width="1920" height="1080" aria-label="Vidéo de 27 secondes avec musique : Globe OS, un système pour PC en construction. Le bureau est vide, une grande sphère se réveille et tout passe par elle"></video></figure>
+      <p>Un système pour PC, construit sur une base Linux. Pas&nbsp;d'icônes sur le bureau, pas de barre : tout passe par le globe.</p>
+      <p>Il démarre déjà, et il avance chaque jour. Filmé&nbsp;dans un PC virtuel, pas encore à télécharger.</p>
+      <p class="legende">Images du 31 décembre 2026, effets ajoutés au montage · <a href="https://youtu.be/ll6GP02p9Mk">aussi sur YouTube</a></p>
+      <p class="ctas"><a class="cta-geant" href="globe-os.html">Découvrir Globe OS</a></p>
+    </section>
     <section class="sobres" aria-label="Quelques globes"><div class="choix"><button type="button" data-g="diamant" aria-pressed="false"><i style="background-image:url(video/jours-diamant.jpg)"></i>Diamant noir</button><button type="button" data-g="fume" aria-pressed="false"><i style="background-image:url(video/jours-fume.jpg)"></i>Verre fumé</button><button type="button" data-g="eclipse" aria-pressed="false"><i style="background-image:url(video/jours-eclipse.jpg)"></i>Éclipse</button><button type="button" data-g="hexagones" aria-pressed="false"><i style="background-image:url(video/jours-hexagones.jpg)"></i>Hexagones</button><button type="button" data-g="kintsugi" aria-pressed="false"><i style="background-image:url(video/jours-kintsugi.jpg)"></i>Kintsugi</button><button type="button" data-g="terreneon" aria-pressed="false"><i style="background-image:url(video/jours-terreneon.jpg)"></i>Terre néon</button><button type="button" data-g="neon" aria-pressed="false"><i style="background-image:url(video/jours-neon.jpg)"></i>Néon</button></div><p class="legende centre">Touche un globe, il tourne. Plus de 60 au choix.</p></section>
     <script>(function(){var s=document.querySelector(".sobres"),l=s.querySelectorAll("button"),calme=matchMedia("(prefers-reduced-motion:reduce)").matches;function va(b){l.forEach(function(x){var v=x.querySelector("video");x.setAttribute("aria-pressed",x===b);if(x!==b&&v)v.pause()});var i=b.querySelector("i"),v=i.querySelector("video");if(!v){v=document.createElement("video");v.muted=v.loop=v.playsInline=true;v.setAttribute("playsinline","");v.src="video/jours-"+b.dataset.g+".mp4";i.append(v)}var p=v.play();if(p)p.catch(function(){})}l.forEach(function(b){b.onclick=function(){va(b)};b.onpointerenter=function(e){if(e.pointerType==="mouse")va(b)}});if(!calme&&"IntersectionObserver" in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();va(l[0])}},{threshold:.4});o.observe(s)}})()</script>
 
@@ -93,16 +103,6 @@
       </article>
     </section>
     <p class="centre" style="margin-top:1.4rem"><a href="nouveautes.html">Toutes les nouveautés →</a></p>
-
-    <section class="chantier" id="globe-os">
-      <h2>Globe OS</h2>
-      <p class="etat">En construction, bientôt disponible</p>
-      <figure class="pub-tete"><video src="video/globe-os.mp4" poster="video/globe-os.jpg?v=2" controls playsinline preload="none" width="1920" height="1080" aria-label="Vidéo de 27 secondes avec musique : Globe OS, un système pour PC en construction. Le bureau est vide, une grande sphère se réveille et tout passe par elle"></video></figure>
-      <p>Un système pour PC, construit sur une base Linux. Pas&nbsp;d'icônes sur le bureau, pas de barre : tout passe par le globe.</p>
-      <p>Il démarre déjà, et il avance chaque jour. Filmé&nbsp;dans un PC virtuel, pas encore à télécharger.</p>
-      <p class="legende">Images du 31 décembre 2026, effets ajoutés au montage · <a href="https://youtu.be/ll6GP02p9Mk">aussi sur YouTube</a></p>
-      <p class="ctas"><a class="cta-geant" href="globe-os.html">Découvrir Globe OS</a></p>
-    </section>
 
     <h2 id="astuces">Trucs et astuces</h2>
     <p style="display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;text-align:center;max-width:900px;margin:0 auto">
