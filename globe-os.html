@@ -20,7 +20,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Globe OS : un système où tout passe par le globe", "description": "Globe OS, un système pour PC en construction. Images du 31 décembre 2026, effets ajoutés au montage.", "thumbnailUrl": "https://evavidance.github.io/video/globe-os.jpg", "uploadDate": "2027-01-01", "duration": "PT27S", "contentUrl": "https://evavidance.github.io/video/globe-os.mp4", "embedUrl": "https://www.youtube.com/embed/ll6GP02p9Mk", "inLanguage": "fr", "publisher": {"@id": "https://evavidance.github.io/#organisation"}}</script>
   <link rel="icon" href="img/eva-embleme.webp">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="horizon.css?v=6">
+  <link rel="stylesheet" href="horizon.css?v=7">
 </head>
 <body>
   <header class="entete">
@@ -37,7 +37,7 @@
       <a href="windows-navigation-globe.html" hreflang="en" lang="en">English</a>
     </nav>
   </header>
-  <script src="globe-haut.js?v=15"></script>
+  <script src="globe-haut.js?v=16"></script>
 
   <main>
     <section class="chantier tete">
@@ -46,26 +46,55 @@
       <p class="etat">En construction, bientôt disponible</p>
       <figure class="pub-tete"><video src="video/globe-os.mp4" poster="video/globe-os.jpg?v=2" controls playsinline preload="none" width="1920" height="1080" aria-label="Vidéo de 27 secondes avec musique : Globe OS, un système pour PC en construction. Le bureau est vide, une grande sphère se réveille et tout passe par elle"></video></figure>
       <p class="legende">Images du 31 décembre 2026, effets ajoutés au montage · <a href="https://youtu.be/ll6GP02p9Mk">aussi sur YouTube</a></p>
+      <p class="os-liens"><a href="#navigation">Navigation</a><a href="#fonctionnalites">Fonctionnalités</a><a href="#journal">Le journal</a></p>
     </section>
 
     <section class="os-idee">
       <h2>Un bureau vide.<br><span class="neon">Une sphère.</span></h2>
-      <p>Pas d'icônes sur le bureau, pas de barre des tâches. Une petite sphère attend dans son coin. Un clic, elle grandit, avec tes applis dessus.</p>
+      <p>Pas d'icônes sur le bureau, pas de barre des tâches. Une petite sphère attend dans son coin. Un clic, elle grandit, avec tes applis dessus. Tu en ouvres une, elle redevient petite et te laisse la place.</p>
       <div class="os-duo">
-        <figure><img src="img/globe-os-repos.webp" width="1200" height="676" alt="Le bureau de Globe OS au repos : un lac gelé sous une aurore, et une petite sphère bleue dans le coin" loading="lazy"><figcaption>Au repos</figcaption></figure>
-        <figure><img src="img/globe-os-ouvert.webp" width="1200" height="676" alt="Un clic : la grande sphère noire est au milieu de l'écran, Fichiers au centre, Internet, Images, LibreOffice et Commandes autour" loading="lazy"><figcaption>Un clic</figcaption></figure>
+        <figure><img src="img/globe-os-accueil.webp" width="1200" height="676" alt="Le bureau de Globe OS au repos : un lac gelé sous une aurore, la petite planète de l'heure à gauche et la petite sphère à droite" loading="lazy"><figcaption>Au repos</figcaption></figure>
+        <figure><img src="img/globe-os-globe.webp" width="1200" height="676" alt="Un clic : la grande sphère est au milieu de l'écran, Fichiers au centre, les autres applis autour" loading="lazy"><figcaption>Un clic</figcaption></figure>
       </div>
       <p>Il est construit sur une base Linux.</p>
     </section>
 
-    <section class="os-marche">
-      <h2>Ce qui marche déjà</h2>
-      <p class="os-sous">Dans un PC virtuel. Pas encore essayé sur un vrai PC.</p>
+    <section class="os-nav" id="navigation">
+      <h2>La navigation</h2>
+      <p class="os-sous">Pas de barre, pas de menu Démarrer. Tu fais rouler, tu cliques, ça s'ouvre.</p>
+      <div class="os-phrase">
+        <img src="img/globe-os-nav-dossier.webp" width="1400" height="788" alt="Le dossier Commandes ouvert dans la sphère, entouré d'arcs de lumière" loading="lazy">
+        <div><h3>Tu entres dans tes dossiers</h3><p>Depuis « Dossiers », tout s'ouvre dans la sphère, sans nouvelle fenêtre. Des arcs de lumière tournent autour : tu vois à quelle profondeur tu es. Un double-clic dans le vide, et tu remontes.</p></div>
+      </div>
+      <div class="os-fort">
+        <h3>Tes fenêtres t'entourent</h3>
+        <p>Comme si tu étais assis au milieu d'une sphère. La fenêtre en face est droite, les autres sont penchées tout autour : à gauche, à droite, en haut, en bas. Un clic sur l'une d'elles, et elle vient devant toi.</p>
+        <figure class="os-boucle"><video src="video/globe-os-fenetres.mp4" poster="video/globe-os-fenetres.jpg" muted loop playsinline preload="none" width="1280" height="720" aria-label="Les fenêtres tout autour de toi : celle d'en face est droite, les autres sont penchées à gauche, à droite, en haut et en bas"></video><button type="button" aria-label="Lire ou arrêter la vidéo">Lire</button></figure>
+        <p class="legende film">Filmé image par image.</p>
+        <p class="legende">À la souris ou au clavier. Et si tu préfères plus simple, ça se change dans les réglages.</p>
+      </div>
+      <div class="os-phrase inv">
+        <img src="img/globe-os-nav-page.webp" width="1280" height="720" alt="Une page ouverte, et la petite sphère au bord, à mi-hauteur, là où en est la lecture" loading="lazy">
+        <div><h3>La petite sphère suit ta lecture</h3><p>Tu descends dans une page, elle descend avec toi, le long du bord. Quand tu t'arrêtes pour lire, elle s'efface un peu.</p></div>
+      </div>
+      <div class="os-phrase">
+        <img src="img/globe-os-nav-planete.webp" width="1400" height="788" alt="La petite planète ouverte, avec l'heure, la météo de Paris, le volume et cinq outils" loading="lazy">
+        <div><h3>Une petite planète pour l'heure</h3><p>À part du globe, là où tu la poses. Elle tourne : l'heure et la météo de ta ville, puis le réseau et le son. Un clic, et tu règles le volume sans quitter ce que tu fais.</p></div>
+      </div>
+    </section>
+
+    <section class="os-marche" id="fonctionnalites">
+      <h2>Ce qu'il sait faire</h2>
+      <p class="os-sous">L'essentiel est là, à portée de sphère.</p>
       <div class="grille">
-        <div class="carte"><h3>L'essentiel est là</h3><p>Fichiers, Internet, documents, images, PDF, vidéo et musique, bloc-notes, calculatrice, capture d'écran.</p></div>
-        <div class="carte"><h3>Les commandes aussi</h3><p>Le son, la luminosité, le wifi, l'extinction : tout passe par le globe. Le wifi n'a été essayé qu'avec un réseau simulé.</p></div>
-        <div class="carte"><h3>Une corbeille discrète</h3><p>Attrape un fichier : elle s'ouvre sous le globe. Elle demande toujours avant de se vider.</p></div>
-        <div class="carte"><h3>À ton goût</h3><p>Trois fonds d'écran, et plusieurs looks de sphère.</p></div>
+        <div class="carte"><h3>Tous les jours</h3><p>Fichiers, Internet, documents, images, PDF, vidéo, musique, bloc-notes, calculatrice, capture d'écran.</p></div>
+        <div class="carte"><h3>Ajouter une appli</h3><p>Tu tapes son nom, tu dis oui, sa bulle arrive sur le globe. Une centaine d'applis rangées par famille, et d'autres par la recherche.</p></div>
+        <div class="carte"><h3>Les mises à jour</h3><p>Il regarde une fois par jour. Rien ne s'installe sans ton accord.</p></div>
+        <div class="carte"><h3>Imprimer</h3><p>Tu choisis ton imprimante dans le globe. Un clic droit sur un fichier, et il part à l'impression.</p></div>
+        <div class="carte"><h3>Bluetooth et wifi</h3><p>Ils se règlent dans le globe.</p></div>
+        <div class="carte"><h3>Des programmes Windows</h3><p>Certains s'ouvrent comme les autres applis, au milieu de tes fenêtres.</p></div>
+        <div class="carte"><h3>Une corbeille discrète</h3><p>Attrape un fichier, elle s'ouvre sous le globe. Elle demande toujours avant de se vider.</p></div>
+        <div class="carte"><h3>À ton goût</h3><p>Trois fonds d'écran, 50 looks de sphère, et chaque effet de lumière peut se couper.</p></div>
       </div>
       <div class="os-phrase">
         <img src="img/globe-os-phrase.webp" width="900" height="506" alt="La phrase « le son est trop fort » écrite sous le globe, qui propose trois bulles : Moins fort au centre, Plus fort et Couper le son" loading="lazy">
@@ -73,23 +102,18 @@
       </div>
     </section>
 
-    <section class="os-suite">
-      <h2>En préparation</h2>
-      <p class="os-sous">Pas encore dans le système. Un avant-goût, dessiné au montage.</p>
-      <figure><div><img src="img/globe-os-fenetres-3d.webp" width="1600" height="900" alt="Aperçu dessiné au montage : trois fenêtres en profondeur au-dessus du lac gelé, celle du milieu de face, les deux autres penchées, et la petite sphère en bas à droite" loading="lazy"><b>Dessiné au montage</b></div><figcaption>Les fenêtres défilent, celle du milieu reste de face.</figcaption></figure>
-      <figure><div><img src="img/globe-os-page.webp" width="1600" height="900" alt="Aperçu dessiné au montage : une page ouverte au milieu, une fenêtre de fichiers penchée à gauche, et la petite sphère à droite, à hauteur de lecture" loading="lazy"><b>Dessiné au montage</b></div><figcaption>La petite sphère descend avec la page.</figcaption></figure>
-      <p class="os-plus">Et des effets de lumière, qu'on pourra couper.</p>
-    </section>
-
-    <section class="os-journal">
+    <section class="os-journal" id="journal">
       <h2>Le journal</h2>
+      <p class="os-sous">En construction. Il n'y a rien à télécharger pour le moment.</p>
       <ol>
+        <li><time datetime="2027-01-01">1er janvier 2027</time><span>Les fenêtres s'installent autour de toi, et la petite planète donne l'heure et la météo.</span></li>
         <li><time datetime="2027-01-01T00:47:00+01:00">1er janvier 2027</time><span>0 h 47 : Globe OS apparaît sur le site, avec sa première vidéo.</span></li>
         <li><time datetime="2026-12-31">31 décembre 2026</time><span>Premier démarrage de Globe OS, le globe comme seul accès.</span></li>
       </ol>
     </section>
 
-    <p class="legende mention-boule" style="max-width:760px;margin:4rem auto 0">Globe OS : le globe, ses visuels et la vidéo © 2026-2027 Daniel Técher — EvaViDance. Tous droits réservés. Les logiciels libres qu'il utilise gardent chacun leur licence.</p>
+    <p class="legende mention-boule" style="max-width:760px;margin:4rem auto 0">Globe OS : le globe, ses visuels et la vidéo © 2026-2027 Daniel Técher — EvaViDance. Tous droits réservés. Les logiciels libres qu'il utilise gardent chacun leur licence.<br>Météo : MET Norway. Noms de villes : GeoNames (<a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a>).</p>
+    <script>(function(){var f=document.querySelector(".os-boucle"),v=f.querySelector("video"),b=f.querySelector("button"),c=navigator.connection,stop=matchMedia("(prefers-reduced-motion:reduce)").matches||!!(c&&c.saveData);function dit(){b.textContent=v.paused?"Lire":"Pause"}v.onplay=v.onpause=dit;b.onclick=function(){stop=!v.paused;stop?v.pause():v.play()};if("IntersectionObserver" in window)new IntersectionObserver(function(e){if(!e[0].isIntersecting)v.pause();else if(!stop)v.play().catch(function(){})},{threshold:.4}).observe(f)})()</script>
   </main>
 
   <footer>
