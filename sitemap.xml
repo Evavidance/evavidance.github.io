@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://evavidance.github.io/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://evavidance.github.io/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://evavidance.github.io/globe-os.html</loc><lastmod>2027-01-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://evavidance.github.io/video/globe-os.jpg</video:thumbnail_loc>
+      <video:title>Globe OS : un système où tout passe par le globe</video:title>
+      <video:description>Globe OS, un système pour PC en construction. Images du 31 décembre 2026, effets ajoutés au montage.</video:description>
+      <video:content_loc>https://evavidance.github.io/video/globe-os.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2027-01-01</video:publication_date>
+    </video:video>
+  </url>
   <url><loc>https://evavidance.github.io/globe-de-navigation-windows.html</loc><lastmod>2026-12-30</lastmod>
     <video:video>
       <video:thumbnail_loc>https://evavidance.github.io/video/toutes-tes-applis-16-9.jpg?v=2</video:thumbnail_loc>
